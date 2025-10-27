@@ -1,0 +1,47 @@
+name: 自动提交学习记录
+
+on:
+  schedule:
+    # 每天北京时间晚上11点自动提交
+    - cron: '0 15 * * *'
+  workflow_dispatch: # 允许手动触发
+
+jobs:
+  auto-commit:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: 检出代码
+      uses: actions/checkout@v3
+      with:
+        token: ${{ secrets.GITHUB_TOKEN }}
+    
+    - name: 配置Git
+      run: |
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action"
+    
+    - name: 检查是否有变更
+      id: check-changes
+      run: |
+        if [ -n "$(git status --porcelain)" ]; then
+          echo "changes=true" >> $GITHUB_OUTPUT
+        else
+          echo "changes=false" >> $GITHUB_OUTPUT
+        fi
+    
+    - name: 添加所有变更
+      if: steps.check-changes.outputs.changes == 'true'
+      run: |
+        git add .
+        git commit -m "📚 自动提交学习记录 - $(date '+%Y-%m-%d %H:%M:%S')"
+    
+    - name: 推送到远程仓库
+      if: steps.check-changes.outputs.changes == 'true'
+      run: |
+        git push origin main
+    
+    - name: 无变更提示
+      if: steps.check-changes.outputs.changes == 'false'
+      run: |
+        echo "没有新的学习记录需要提交"
