@@ -5,7 +5,7 @@
 ### 1. 复制模板文件
 ```bash
 # 复制每日记录模板
-cp 01_daily/template-daily.md 01_daily/2025/10/2025-10-27.md
+cp 01_daily/template-daily.md 01_daily/2025/10/2025-10-28.md
 
 # 复制周总结模板
 cp 02_weekly/template-weekly.md 02_weekly/2025-week43.md
