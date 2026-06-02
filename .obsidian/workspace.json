@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "56f1f1ee6e5299aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "a108c7449193feb6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "11fb2dc8d6ef9f10",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "abea19d2302b4968",
+    "type": "split",
+    "children": [
+      {
+        "id": "0ed0a6e52f595a22",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3ac72282b64ab1da",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "253209ca9f09d21e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "f2a13811a1264a5a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f7367629fe9d2e91",
+    "type": "split",
+    "children": [
+      {
+        "id": "b3936d033d7e802f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba7d469182450eaa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "04_topics/ai-agent-systems.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for ai-agent-systems"
+            }
+          },
+          {
+            "id": "5bdacdbe5eef1560",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "04_topics/ai-agent-systems.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from ai-agent-systems"
+            }
+          },
+          {
+            "id": "b57fa5eb430c6ee2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9ea38669fe0fcbf3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "4e5a26ba7bd07048",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "f55e5bf2c9aeae5f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "command-palette:打开命令面板": false,
+      "templates:插入模板": false,
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "3ac72282b64ab1da",
+  "lastOpenFiles": [
+    "未命名 1.md",
+    "未命名 2.base",
+    "未命名 1.canvas",
+    "未命名 1.base",
+    "未命名.base",
+    "未命名.canvas",
+    "01_daily/2026/1/2026-01-27.md",
+    "01_daily/2026/1/2026-01-26.md",
+    "01_daily/2026/1/2026-01-07.md",
+    "01_daily/2026/1/2026-01-06.md",
+    "01_daily/2026/1/2026-01-05.md",
+    "01_daily/2026/1/2026-01-04.md",
+    "01_daily/2025/12/2025-12-26.md",
+    "01_daily/2025/12/2025-12-23.md",
+    "01_daily/2025/12/2025-12-22.md",
+    "01_daily/2025/12/2025-12-13.md",
+    "01_daily/2025/12/2025-12-1.md",
+    "01_daily/2025/11/2025-11-28.md",
+    "01_daily/2025/11/2025-11-27.md",
+    "01_daily/2025/11/2025-11-26.md",
+    "01_daily/2025/11/2025-11-25.md",
+    "01_daily/2025/11/2025-11-24.md",
+    "01_daily/2025/11/2025-11-4.md",
+    "01_daily/2025/11/2025-11-10.md",
+    "01_daily/2025/10/2025-10-28.md",
+    "01_daily/2026/4/2026-04-03.md",
+    "01_daily/2026/4/2026-04-08.md",
+    "01_daily/2026/4/2026-04-10.md",
+    "01_daily/2026/4/2026-04-16.md",
+    "01_daily/2026/4/2026-04-20.md",
+    "01_daily/2026/4/2026-04-17.md",
+    "Pasted image 20260417175011.png",
+    "Pasted image 20260417174912.png",
+    "Pasted image 20260417174441.png",
+    "Pasted image 20260417174344.png",
+    "Pasted image 20260417174215.png",
+    "Pasted image 20260408165656.png",
+    "Pasted image 20260408165200.png",
+    "未命名",
+    "01_daily/2026/4",
+    "Untitled.canvas",
+    "03_monthly/2026",
+    "03_monthly/2025",
+    "02_weekly/2026",
+    "02_weekly/2025",
+    "00_Inbox"
+  ]
+}
